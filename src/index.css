@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple container */
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg shadow text-sm font-medium;
+}
+.btn-primary {
+  @apply btn bg-blue-600 text-white hover:bg-blue-700;
+}
+.btn-secondary {
+  @apply btn bg-gray-200 hover:bg-gray-300;
+}
+.input {
+  @apply w-full border-b-2 border-black bg-white  px-3 py-2 outline-none  focus:border-b-2 focus:border-blue-500;
+}
